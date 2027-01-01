@@ -1,1 +1,1 @@
-All contributions, bug reports, bug fixes, documentation improvements, enhancements, and ideas are welcome.
+Our Pledge, Our Standards, Enforcement Responsibilities, Scope, Enforcement, Enforcement Guidelines and Attribution. Open the file on GitHub and copy its address from your browser, so your link opens the file itself and not the repository's main page.
